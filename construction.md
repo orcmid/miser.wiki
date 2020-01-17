@@ -30,12 +30,19 @@ This worked locally, and the GitHub client aided me in making commits.  When I
 did the command-line `git push origin master` I was asked to log in to GitHub
 and also provide my (Microsoft) Authenticator code.  That all worked.
 
-I don't know if the GitHub client will have more luck pushing or not.  It
-doesn't seem to recognize the miser.wiki as an `orcmid` project.  I don't know
-if that will change.
+Basically, the GitHub client does not recognize that the clone I created with
+the command line is under `orcmid` on GitHub.  It still won't push, although
+it will commit.  I can continue to push using the command line, and I don't
+have to go through the logon ritual again.  I need to make it handier to do
+the push.  I can do that.
 
 Another peculiarity of GitHub project wikis is there is no repository view of
 the wiki on GitHub, so I can't see into subfolders.  This could be weird.
+
+I must now see how cross-referencing of pages works and what the MarkDown
+counterparts are.  I want to reach into the `construction/` subfolder and also
+include images in pages.  I would like to have the specialized construction
+topic be there and not at the Home level.  We'll see.
 
 I meant for the Wiki to be farely casual, but I thought construction management
 needed to be documented on the Wiki.  I guess I could document it on `docs/`
