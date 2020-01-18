@@ -1,0 +1,111 @@
+construction.txt 0.0.0               UTF-8                       dh:2020-01-18
+----|----1----|----2----|----3----|----4----|----5----|----6----|----7----|--*
+
+                           The Miser Project Wiki
+                           ======================
+
+                   <https://github.com/orcmid/miser/wiki>
+                 <https://github.com/orcmid/miser.wiki.git>
+               clone miser.wiki/construction/construction.txt
+
+              GITHUB MISER PROJECT WIKI CONSTRUCTION MATERIAL
+              -----------------------------------------------
+
+MANIFEST
+
+  construction.txt
+               this manifest and job-jar file
+
+       cloning.md
+               <https://github.com/orcmid/miser/wiki/cloning/> source
+      c200100a-CloningMiserWiki.png
+      c200100c-ManualPushingChanges.png
+      c200100d-SecondManualPush.png
+      c200100e-SubFolderStructure.png
+
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+                      Copyright 2020 Dennis E. Hamilton
+
+    Licensed under the Apache License, Version 2.0 (the "License");
+    you may not use this file except in compliance with the License.
+    You may obtain a copy of the License at
+
+        http://www.apache.org/licenses/LICENSE-2.0
+
+    Unless required by applicable law or agreed to in writing, software
+    distributed under the License is distributed on an "AS IS" BASIS,
+    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    See the License for the specific language governing permissions and
+    limitations under the License.
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+ TODO
+
+   * Confirm that presence of this page happens without mishap and there
+     is no disturbance of how the wiki operates and is preserved in a .git.
+
+   * Create construction.md for the overall Construction Material coverage.
+
+   * Make a synopsis atop this page.
+
+   * Address Public Editing of the wiki and structure-preservation issues,
+     especially around the construction structure and ways of annotating it.
+     An experiment might be needed.  Maybe elsewhere, such as adv10 or
+     nfoTools.
+
+   * The use of skeleton and scaffolding structure should be recovered and
+     also discussed (von Clueless).  The difference that arises with wikis
+     and blogs being editable from the side is also relevant to how one
+     ensures preservation.
+
+   * This structure is serving as the prototype for other project wikis,
+     especially nfoTools which will be relevant to oMiser implementations.
+
+   * Create a project issue on all the documentation: *.txt files in the
+     repositories, the docs/ source of <https://orcmid.github.io/miser/>,
+     issues as narratives, and the wiki.
+
+   * Introduce a clean way to talk about the *authored" wiki and the
+     "authored" source that the wiki is generated from and preserved in.
+
+   * Identify adaptation of the infrastructure technique used on sites such
+     as miser-theory or the nfoCentrale sites in general.  Find appropriate
+     links.
+
+   * GitHub documentation suggests that wikis (can) have themes.  It might
+     be necessary to replicate the work in docs/construction/ with regard to
+     that.
+
+  * If a theme is customized, determine where and how that works.
+
+  * Work through all of the feature cases of GitHub Markdown to see what
+     works with the default template.  Complete that effort on docs/ and
+     then replicate it here, with appropriate sub-structure usage.
+
+   * Create a test document (set) that demonstrates the main Markup
+     provisions.
+
+   * Create a folder (i.e., plain/ that carries captured images of the
+     current test/demo document under the default template)
+
+   * Create a version of the text ruler for the markdown pages, and their
+     editing layout that works cleanly in source-code editing.
+
+   * Maybe it is harmonious to call this the/a Construction Zone ?
+
+   * Also, "Document Engineering"
+
+   * Confirm preservation with pre-HTML5 browsers, such as Internet Explorer.
+
+
+ - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+
+
+ 0.0.0 2020-01-18-09:16 Create placeholder and initial TODOs for Miser
+       Project Wiki nested construction/ folder in support of the Wiki
+       Document Engineering.
+
+                      *** end of construction.txt ***
