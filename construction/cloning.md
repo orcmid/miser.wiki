@@ -52,6 +52,6 @@ References to assets (i.e., image files) must be as if relative from the home
 level.  That is how the images here have been brought into view.
 
 Even though this page is at a different level than the URL shown for it in the
-Wiki view, editing in the Wiki view puts its results in the correct place.
+Wiki view, editing in the Wiki view puts its results in the correct (sub-folder) place.
 
 Let's see how else we are getting on so far.
