@@ -23,8 +23,10 @@ I can register the cloned repository as an existing repository with GitHub.
 It will recognize changes and allow me to make commits to that local clone.
 Attempts to push simply fail.  There is no message yet nothing happens.
 
-Thanks to Stack Overflow, I found a way to do a manual Git Push that appears
-to have succeeded.  The advice was at https://stackoverflow.com/questions/10573957/pushing-from-local-repository-to-github-hosted-remote
+Thanks to Stack Overflow, I found a way to do a manual Git Push that succeeds.
+The advice was at https://stackoverflow.com/questions/10573957/pushing-from-local-repository-to-github-hosted-remote
+
+![First-Time Push via Command-Line](construction/c200100c-ManualPushingChanges.png)
 
 For the first push, `git push origin master`, there was a pop-up to log into
 GitHub and then provide my (Microsoft) Authenticator code.  After that first
@@ -32,6 +34,8 @@ time, am apparently set up just fine.  I can do `git push` and `git pull`
 operations just fine.  The GitHub client is no good for these.  I made
 lapsing in and out of command-line operation easier and I'm satisfied with
 that much.
+
+![SubsequentPushing](construction/c200100d-SecondManualPush.png)
 
 ## Subfolders in GitHub Wikis
 
@@ -42,10 +46,10 @@ no repository view of the wiki, so I can't see into the subfolders there.
 
 I also discovered that MarkDown pages in subfolders, such as this one are
 elevated in the published wiki as if the folder has been flattened away.
-I must now learn how references to the asset will work in the face of that.
+References to assets (i.e., image files) must be as if relative from the home
+level.  That is how the images here have been brought into view.
 
-I also want to ensure that editing this page in the wiki view will still
-make the changes in the location where I have it in the `miser.wiki`
-repository.  This paragraph is the change I made to test that.
+Even though this page is at a different level than the URL shown for it in the
+Wiki view, editing in the Wiki view puts its results in the correct place.
 
-Let's see how we are getting on so far.
+Let's see how else we are getting on so far.
