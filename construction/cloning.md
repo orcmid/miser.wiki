@@ -44,6 +44,8 @@ based on the idea that pages that having their own assets need to be in a
 subfolder in company with their unique assets.  On the GitHub side, there is
 no repository view of the wiki, so I can't see into the subfolders there.
 
+![Construction Subfolder](construction/c200100e-SubFolderStructure.png)
+
 I also discovered that MarkDown pages in subfolders, such as this one are
 elevated in the published wiki as if the folder has been flattened away.
 References to assets (i.e., image files) must be as if relative from the home
