@@ -14,6 +14,8 @@ The GitHub help files specify the URL to use when cloning a wiki.  I did that
 and the cloning happened into a folder I create alongside my existing GitHub
 clones.
 
+![Cloning via Command-Line](c200100a-CloningMiserWiki.png)
+
 I learned I cannot do this within the GitHub Windows client.  It indicates
 that the repository does not exist.
 
