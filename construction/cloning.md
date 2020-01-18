@@ -56,7 +56,8 @@ Wiki view, editing in the Wiki view puts its results in the correct (sub-folder)
 
 I can make the document engineering and my adaptation of construction zones/materials
 visible also by linking, the only way to make that public short of someone cloning
-the orcmid/miser.wiki.git repository.  The [construction.txt](construction/construction.txt) manifest and TODOs can
+the orcmid/miser.wiki.git repository.  The
+[construction.txt](construction/construction.txt) manifest and TODOs can
 be seen this way.
 
 Let's see how else we are getting on so far.
