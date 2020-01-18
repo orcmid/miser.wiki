@@ -42,4 +42,8 @@ I also discovered that MarkDown pages in subfolders, such as this one are
 elevated in the published wiki as if the folder has been flattened away.
 I must now learn how references to the asset will work in the face of that.
 
+I also want to ensure that editing this page in the wiki view will still
+make the changes in the location where I have it in the `miser.wiki`
+repository.  This paragraph is the change I made to test that.
+
 Let's see how we are getting on so far.
