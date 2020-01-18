@@ -30,7 +30,7 @@ The advice was at https://stackoverflow.com/questions/10573957/pushing-from-loca
 
 For the first push, `git push origin master`, there was a pop-up to log into
 GitHub and then provide my (Microsoft) Authenticator code.  After that first
-time, am apparently set up just fine.  I can do `git push` and `git pull`
+time, I am apparently set up just fine.  I can do `git push` and `git pull`
 operations just fine.  The GitHub client is no good for these.  I made
 lapsing in and out of command-line operation easier and I'm satisfied with
 that much.
@@ -53,5 +53,10 @@ level.  That is how the images here have been brought into view.
 
 Even though this page is at a different level than the URL shown for it in the
 Wiki view, editing in the Wiki view puts its results in the correct (sub-folder) place.
+
+I can make the document engineering and my adaptation of construction zones/materials
+visible also by linking, the only way to make that public short of someone cloning
+the orcmid/miser.wiki.git repository.  The [construction.txt](construction/construction.txt) manifest and TODOs can
+be seen this way.
 
 Let's see how else we are getting on so far.
