@@ -44,8 +44,14 @@ MANIFEST
 
  TODO
 
-   * Confirm that presence of this page happens without mishap and there
-     is no disturbance of how the wiki operates and is preserved in a .git.
+   * Create a GitHub.bat file and adjust the GitHub Projects cmd.exe short-
+     cut to employ it instead of anything to do with Node at this point.
+
+   * Switch to Terminal if possible, so that there is Unicode support and
+     the eventual oFrugal command-line operation.
+
+   * Note to Self: Fit this into the use of SML/NJ from a console session
+     somehow?  There needs to be better documentation inside the project.
 
    * Create construction.md for the overall Construction Material coverage.
 
@@ -79,9 +85,9 @@ MANIFEST
      be necessary to replicate the work in docs/construction/ with regard to
      that.
 
-  * If a theme is customized, determine where and how that works.
+   * If a theme is customized, determine where and how that works.
 
-  * Work through all of the feature cases of GitHub Markdown to see what
+   * Work through all of the feature cases of GitHub Markdown to see what
      works with the default template.  Complete that effort on docs/ and
      then replicate it here, with appropriate sub-structure usage.
 
@@ -103,7 +109,8 @@ MANIFEST
 
  - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 
-
+ 0.0.1 2020-01-18-09:39 Touch up and Manage TODOs, document-engineering
+       progress
  0.0.0 2020-01-18-09:16 Create placeholder and initial TODOs for Miser
        Project Wiki nested construction/ folder in support of the Wiki
        Document Engineering.
